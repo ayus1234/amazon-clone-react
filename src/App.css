@@ -1,0 +1,126 @@
+:root {
+  --primary-color: #0f1111;
+  --secondary-color: #febd68;
+  --hover-color: #f3a847;
+  --text-light: #cccccc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e3e6e6;
+}
+
+body.dark-mode {
+  --primary-color: #232f3e;
+  --text-light: #ffffff;
+  background-color: #121212;
+  color: var(--text-light);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Hero Section */
+.hero-section {
+  background-size: cover;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-msg {
+  background-color: white;
+  color: black;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  margin-bottom: 25px;
+  font-size: 0.85rem;
+}
+
+.hero-msg a {
+  color: #007185;
+  text-decoration: none;
+}
+
+.hero-msg a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Shop Section */
+.shop-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+  background-color: #e3e6e6;
+}
+
+body.dark-mode .shop-section {
+  background-color: #1a1a1a;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+}
+
+.foot-panel1 {
+  background-color: #37475a;
+  color: white;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.foot-panel1 p {
+  padding: 15px;
+  cursor: pointer;
+}
+
+.foot-panel1 p:hover {
+  background-color: #485769;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 300px;
+  }
+
+  .hero-msg {
+    width: 90%;
+    padding: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 200px;
+  }
+
+  .hero-msg {
+    width: 95%;
+    font-size: 0.75rem;
+  }
+}
